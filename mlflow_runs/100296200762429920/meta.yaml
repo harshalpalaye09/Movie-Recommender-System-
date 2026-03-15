@@ -1,0 +1,7 @@
+artifact_location: file:e:/DS_projects/movie-recommender/movie-recommender/notebooks/../mlflow_runs/100296200762429920
+creation_time: 1773518462562
+experiment_id: '100296200762429920'
+last_update_time: 1773518462562
+lifecycle_stage: active
+name: movie-recommender
+workspace: default

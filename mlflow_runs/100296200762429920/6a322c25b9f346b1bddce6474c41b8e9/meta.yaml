@@ -1,0 +1,14 @@
+artifact_uri: file:e:/DS_projects/movie-recommender/movie-recommender/notebooks/../mlflow_runs/100296200762429920/6a322c25b9f346b1bddce6474c41b8e9/artifacts
+end_time: 1773518493525
+entry_point_name: ''
+experiment_id: '100296200762429920'
+lifecycle_stage: active
+run_id: 6a322c25b9f346b1bddce6474c41b8e9
+run_name: count_5k_unigram
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1773518491520
+status: 3
+tags: []
+user_id: SP
